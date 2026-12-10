@@ -1,0 +1,22 @@
+[component]
+name = "SigmaOS-tempfile"
+kind = "library"
+version = "0.1.0"
+format = "rust"
+id = "tempfile"
+license = "GPL-3.0-or-later"
+description = "tempfile(1)-compatible safe temp file creator: TMPDIR, prefix/suffix/mode, literal -n names, O_EXCL collision retry (verified vs tempfile 5.17)"
+
+[component.metadata]
+category = "system"
+branch = "main"
+docs = "README.md"
+
+[contract]
+provides = ["tempfile", "sigmaos-tempfile"]
+depends_on = []
+
+[maturity]
+status = "stable"
+test_evidence = "cargo test: 9 unit tests green; behavior verified vs tempfile 5.17; clippy -D warnings clean; fmt clean"
+next_milestone = "mktemp(1) template mode (XXXXXXXXXX); --tmpdir long-opt alias; directory creation mode"
