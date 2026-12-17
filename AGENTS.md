@@ -24,3 +24,7 @@ cargo fmt --check
   `-d` takes a DIR argument, `-n` uses a literal path, positional args
   ignored, errors like `open: File exists`.
 - RNG is injectable via `create_with`/`Rng` for deterministic tests.
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-tempfile-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
