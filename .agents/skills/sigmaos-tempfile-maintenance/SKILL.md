@@ -1,6 +1,6 @@
 ---
 name: sigmaos-tempfile-maintenance
-description: Maintain SigmaOS-tempfile (system): tempfile(1)-compatible safe temp file creator: TMPDIR, prefix/suffix/mode, literal -n names, O_EXCL collision retry (verified vs tempfile 5.17)
+description: "Maintain SigmaOS-tempfile (system): tempfile(1)-compatible safe temp file creator: TMPDIR, prefix/suffix/mode, literal -n names, O_EXCL collision retry (verified vs tempfile 5.17)"
 ---
 
 # SigmaOS-tempfile Maintenance & Parity Skill
