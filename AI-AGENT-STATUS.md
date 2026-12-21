@@ -11,8 +11,8 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust — 2 source file(s), ~419 LOC + 1 shell script(s), ~6 LOC
 - **Language:** rust · **Maturity:** stable
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs(skill): fill maintenance status fields from STATUS.md (2026-12-21)
-- **Working tree:** clean
+- **Last commit:** docs: refresh STATUS.md what's-next + skill maturity + generated snapshots (2026-12-21)
+- **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
 
@@ -22,6 +22,15 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Interconnect:** `tools-sigmaos.sh` present
 - **Provides:** tempfile, sigmaos-tempfile
 - **Depends on:** —
+
+## What's next
+
+- **Declared maturity:** `stable`
+- **Next milestone:** mktemp(1) template mode (XXXXXXXXXX); --tmpdir long-opt alias; directory creation mode
+- **Test evidence:** cargo test: 9 unit tests green; behavior verified vs tempfile 5.17; clippy -D warnings clean; fmt clean
+- Declared next milestone: mktemp(1) template mode (XXXXXXXXXX); --tmpdir long-opt alias; directory creation mode
+- Regression-watch: keep parity audits green, respond to fleet issues, and document behavior changes in `wiki/`.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
 
 ## AI agent rules for future development
 
