@@ -4,7 +4,7 @@ tempfile(1)-compatible safe temp file creator: TMPDIR, prefix/suffix/mode, liter
 
 ## Overview
 
-`SigmaOS-tempfile` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-tempfile` — tempfile(1)-compatible safe temp file creator: TMPDIR, prefix/suffix/mode, literal -n names, O_EXCL collision retry (verified vs tempfile 5.17). It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
