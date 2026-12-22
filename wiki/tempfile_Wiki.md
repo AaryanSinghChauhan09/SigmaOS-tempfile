@@ -6,7 +6,7 @@ tempfile(1)-compatible safe temp file creator: TMPDIR, prefix/suffix/mode, liter
 
 SigmaOS-tempfile is a SigmaOS component. **Kind:** library · **Category:** system
 
-**Provides:** `tempfile` `sigmaos-tempfile`
+**Provides:** `tempfile`, `sigmaos-tempfile`
 
 **Depends on:** (none)
 
