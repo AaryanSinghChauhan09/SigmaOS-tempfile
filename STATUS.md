@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  tempfile  sigmaos-tempfile
+- Provides:  `tempfile`, `sigmaos-tempfile`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
