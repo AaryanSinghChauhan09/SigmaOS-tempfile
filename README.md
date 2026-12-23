@@ -27,6 +27,12 @@ tempfile [-d DIR] [-p PREFIX] [-s SUFFIX] [-m MODE] [-n FILE]
 `TempOpts`, `create`, `create_with`, `parse_args`, `parse_mode`,
 `RANDOM_LEN`.
 
+## What's next
+
+- Declared next milestone: mktemp(1) template mode (XXXXXXXXXX); --tmpdir long-opt alias; directory creation mode
+- Regression-watch: keep parity audits green, respond to fleet issues, and document behavior changes in `wiki/`.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
+
 ## See Also
 
 - SigmaOS-mktemp (if present) — template-based variant
