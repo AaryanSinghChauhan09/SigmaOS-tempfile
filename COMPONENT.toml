@@ -17,6 +17,6 @@ provides = ["tempfile", "sigmaos-tempfile"]
 depends_on = []
 
 [maturity]
-status = "stable"
+status = "Stable"
 test_evidence = "cargo test: 9 unit tests green; behavior verified vs tempfile 5.17; clippy -D warnings clean; fmt clean"
 next_milestone = "mktemp(1) template mode (XXXXXXXXXX); --tmpdir long-opt alias; directory creation mode"
